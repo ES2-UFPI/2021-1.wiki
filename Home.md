@@ -10,11 +10,11 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: Hidden in the Dark
 #### Lider Atual: [Felipe](https://github.com/FelipeTorress)
 #### Membros:
-* Nome1 - [Felipe](https://github.com/FelipeTorress)
-* Nome2 - [Gustavo André](https://github.com/tiratreco)
-* Nome3 - [Weslley](https://github.com/sirwez)
-* Nome4 - [Lucas](https://github.com/LucasG-Silva)
-* Nome4 - [Gustavo Assunção](https://github.com/gustavogk)
+* Felipe - [FelipeTorress](https://github.com/FelipeTorress)
+* Gustavo André - [tiratreco](https://github.com/tiratreco)
+* Weslley - [sirwez](https://github.com/sirwez)
+* Lucas - [LucasG-Silva](https://github.com/LucasG-Silva)
+* Gustavo Assunção - [gustavogk](https://github.com/gustavogk)
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
 #### Nome: ...
