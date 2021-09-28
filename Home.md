@@ -32,7 +32,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Fernando - [MirandaFernando](https://github.com/MirandaFernando)
 * Epaminondas Noronha Feitosa - [NondasNF](https://github.com/NondasNF)
 * Gabriel Soares Cardoso Neto - [gabrielscn](https://github.com/gabrielscn)
-* Nome4 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
+* João Matheus Oliveira de Carvalho - [thodoroki](https://github.com/thodoroki)
 
 
 
