@@ -29,7 +29,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: ...
 #### Lider Atual: [NOME](https://github.com/USUARIO_GITHUB)
 #### Membros:
-* Nome1 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
+* Fernando - [MirandaFernando](https://github.com/MirandaFernando)
 * Nome2 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 * Nome3 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 * Nome4 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
