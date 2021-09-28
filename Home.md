@@ -26,8 +26,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Nome4 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
-#### Nome: ...
-#### Lider Atual: [NOME](https://github.com/USUARIO_GITHUB)
+#### Nome: AnimL
+#### Lider Atual: [Epaminondas](https://github.com/NondasNF)
 #### Membros:
 * Fernando - [MirandaFernando](https://github.com/MirandaFernando)
 * Epaminondas Noronha Feitosa - [NondasNF](https://github.com/NondasNF)
