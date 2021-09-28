@@ -30,7 +30,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Lider Atual: [NOME](https://github.com/USUARIO_GITHUB)
 #### Membros:
 * Fernando - [MirandaFernando](https://github.com/MirandaFernando)
-* Nome2 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
+* Epaminondas Noronha Feitosa - [NondasNF](https://github.com/NondasNF)
 * Nome3 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 * Nome4 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 
