@@ -16,14 +16,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Lucas - [LucasG-Silva](https://github.com/LucasG-Silva)
 * Gustavo Assunção - [gustavogk](https://github.com/gustavogk)
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
-#### Nome: ...
-#### Lider Atual: [NOME](https://github.com/USUARIO_GITHUB)
+## EQUIPE 2 - (https://github.com/ES2-UFPI/InfecTracker)
+#### Nome: InfecTracker
+#### Lider Atual: [Alison](https://github.com/louzeiroalison)
 #### Membros:
-* Nome1 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
-* Nome2 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
-* Nome3 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
-* Nome4 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
+* Mateus - [mtsrib](https://github.com/mtsrib)
+* Alison - [louzeiroalison](https://github.com/louzeiroalison)
+* Gabriel Sousa - [tiarmade](https://github.com/tiarmade)
+* Carlos - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
 #### Nome: AnimL
