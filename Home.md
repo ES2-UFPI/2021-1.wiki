@@ -31,7 +31,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Membros:
 * Fernando - [MirandaFernando](https://github.com/MirandaFernando)
 * Epaminondas Noronha Feitosa - [NondasNF](https://github.com/NondasNF)
-* Nome3 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
+* Gabriel Soares Cardoso Neto - [gabrielscn](https://github.com/gabrielscn)
 * Nome4 - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 
 
