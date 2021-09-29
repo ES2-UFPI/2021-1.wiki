@@ -25,7 +25,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Gabriel Sousa - [tiarmade](https://github.com/tiarmade)
 * Carlos - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 3 - (https://github.com/ES2-UFPI/AnimL)
 #### Nome: AnimL
 #### Lider Atual: [Epaminondas](https://github.com/NondasNF)
 #### Membros:
