@@ -20,10 +20,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: InfecTracker
 #### Lider Atual: [Alison](https://github.com/louzeiroalison)
 #### Membros:
-* Mateus - [mtsrib](https://github.com/mtsrib)
 * Alison - [louzeiroalison](https://github.com/louzeiroalison)
 * Gabriel Sousa - [tiarmade](https://github.com/tiarmade)
-* Carlos - [USUARIO_GITHUB](https://github.com/USUARIO_GITHUB)
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/AnimL)
 #### Nome: AnimL
