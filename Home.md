@@ -8,7 +8,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 1 - (https://github.com/ES2-UFPI/Hidden-in-the-Dark)
 #### Nome: Hidden in the Dark
-#### Lider Atual: [Felipe](https://github.com/FelipeTorress)
+#### Lider Atual: [Gustavo Assunção](https://github.com/gustavogk)
 #### Membros:
 * Felipe - [FelipeTorress](https://github.com/FelipeTorress)
 * Gustavo André - [tiratreco](https://github.com/tiratreco)
