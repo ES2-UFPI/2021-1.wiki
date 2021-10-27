@@ -18,7 +18,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/InfecTracker)
 #### Nome: InfecTracker
-#### Lider Atual: [Alison](https://github.com/louzeiroalison)
+#### Lider Atual: [Gabriel Sousa](https://github.com/tiarmade)
 #### Membros:
 * Alison - [louzeiroalison](https://github.com/louzeiroalison)
 * Gabriel Sousa - [tiarmade](https://github.com/tiarmade)
